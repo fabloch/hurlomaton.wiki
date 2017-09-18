@@ -1,1 +1,3 @@
-Welcome to the huuurlomaton wiki!
+# Welcome to the huuurlomaton wiki!
+
+## Table des matières
