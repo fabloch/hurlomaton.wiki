@@ -6,6 +6,6 @@ Le Hurlomaton est un photomaton activé en hurlant et opérant à l'aide d'un Ra
 
 * [To-Do](https://github.com/fabloch/hurlomaton/wiki/To-Do)
 ## Pages pour les utilisateurs/animateurs
-* mise en place de la machine
+* [Mise en place de la machine](https://github.com/fabloch/hurlomaton/wiki/Mise-en-place-de-la-machine): _Comporte les instructions pour mettre en place la machine lors des locations/déplacements_
 * Que faire en cas de problème ?
   
