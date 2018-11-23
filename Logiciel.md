@@ -1,0 +1,1 @@
+Voici les résumés du fonctionnement de chaque script, par catégories
