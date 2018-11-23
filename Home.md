@@ -4,7 +4,7 @@ Le Hurlomaton est un photomaton activé en hurlant et opérant à l'aide d'un Ra
 * [Matériel](https://github.com/fabloch/hurlomaton/wiki/Hardware): _Comporte les informations générales sur le matériel utilisé dans le Hurlomaton de la FABrique du Loch_
 * [Logiciel](https://github.com/fabloch/hurlomaton/wiki/Logiciel): _Comporte les informations générales sur les scripts utilisés dans le Hurlomaton de la FABrique du Loch_
 
-* To-Do
+* [To-Do](https://github.com/fabloch/hurlomaton/wiki/To-Do)
 ## Pages pour les utilisateurs/animateurs
 * mise en place de la machine
 * Que faire en cas de problème ?
