@@ -9,4 +9,4 @@
 
 # Propositions
 * Réduire le nombre de dossiers et le nombre de scripts au maximum
-  * Je pense qu'on pourrait réduire le tout à 3 dossiers (en comptant la racine) et deux scripts
+  * Je pense qu'on pourrait réduire le tout à 3 dossiers (en comptant la racine, sans compter les sub genre slideshow) et deux scripts
