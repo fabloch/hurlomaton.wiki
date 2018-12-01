@@ -8,9 +8,22 @@ Le micro utilisé semble avoir tendance à accumuler l'électricité statique, e
 
 # Caméra
 ## Le programme plante au moment de changer de diapositive et m'indique qu'il ne reçoit aucune réponse de la part de la caméra
-Cela arrive parfois, je ne sais pas encore pourquoi. la solution est en plusieurs étapes:
+Cela arrive parfois, je ne sais pas encore pourquoi.  
 ouvrez un terminal et tapez  
 > cd dev/hurlomaton  
 > bash lancement.sh  
 
 si le problème persiste, redémarrez la machine
+
+# Boutons
+## lorsque j'appuis sur le bouton noir pendant la séquence de démarrage, le hurlomaton m'affiche "pressed white" 
+Cette erreur peut provenir du fait que le bouton noir n'est pas/est mal branché.  
+> Assurez-vous que tous les fils soient encore en place.  
+> Referrez-vous au schéma de branchement (à venir) pour vérifier que les boutons soient au bon emplacement
+
+## lorsque j'appuis sur le bouton blanc lors de la séquence de démarrage, le hurlomaton m'affiche "pressed black"
+Cette ereur arrive lorsque les boutons sont décallés d'un cran.  
+> débranchez les boutons et rebranchez-les un cran en dessous.
+
+# Mon erreur n'apparait pas sur cette page/n'est pas 
+> Contactez la dernière personne à avoir travailler sur la machine et décrivez l'état de la machine ainsi que l'erreur avec le plus de détails possible, envoyez lui des photos en plus si possible.
