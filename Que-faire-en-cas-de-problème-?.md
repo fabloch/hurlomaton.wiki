@@ -25,5 +25,5 @@ Cette erreur peut provenir du fait que le bouton noir n'est pas/est mal branché
 Cette ereur arrive lorsque les boutons sont décallés d'un cran.  
 > débranchez les boutons et rebranchez-les un cran en dessous.
 
-# Mon erreur n'apparait pas sur cette page/n'est pas 
+# Mon erreur n'apparait pas sur cette page/n'est pas connue
 > Contactez la dernière personne à avoir travailler sur la machine et décrivez l'état de la machine ainsi que l'erreur avec le plus de détails possible, envoyez lui des photos en plus si possible.
