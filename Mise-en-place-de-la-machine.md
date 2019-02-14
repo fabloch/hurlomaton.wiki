@@ -12,7 +12,5 @@ Voici le guide de mise en place du Hurlomaton
 
 # Étape 2: le démarage de la machine
 1. Mettez la machine sous tension
-1. Lors du démarage du Raspberry Pi, une console va apparaitre, dans laquelle tous les scripts vont se lancer les un à la suite des autres
+1. Lors du démarage du Raspberry Pi, une console va apparaitre, dans laquelle le script hardware_check va se lancer, suivez ses indications
 1. Pensez à prendre une photo test afin de s'assurer que tout se déroule comme prévu. En cas de problème, consultez la section "que faire en cas de problème ?" ou contactez un des développeurs.
-
-note: A l'heure de la rédaction de ce document, une étape intermédiaire de vérification automatique des périphérique est en attente d'implémentation, il se peut qu'elle soit présente mais que le document ne soit pas mis à jour.
