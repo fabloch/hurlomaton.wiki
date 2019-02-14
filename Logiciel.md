@@ -1,4 +1,5 @@
 Voici les résumés des principaux scripts du Hurlomaton
+* [hardware_check](https://github.com/fabloch/hurlomaton/wiki/Logiciel#0_hardware_checkpy)
 * [crop_watch](https://github.com/fabloch/hurlomaton/wiki/Logiciel/_edit#1_crop_watchpy)
 * [upload_watch](https://github.com/fabloch/hurlomaton/wiki/Logiciel/_edit#2_upload_watchpy)
 * [hurlomaton](https://github.com/fabloch/hurlomaton/wiki/Logiciel/_edit#3_hurlomatonpy)
