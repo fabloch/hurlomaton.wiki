@@ -1,5 +1,5 @@
 # Developpement
-* Faire une partie "vérification matériel" au démarage
+* nothing at the moment
 
 # Documentation
 * faire un meilleur README
