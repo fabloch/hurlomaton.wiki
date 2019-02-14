@@ -4,6 +4,21 @@ Voici les résumés des principaux scripts du Hurlomaton
 * [hurlomaton](https://github.com/fabloch/hurlomaton/wiki/Logiciel/_edit#3_hurlomatonpy)
 * [print_watch](https://github.com/fabloch/hurlomaton/wiki/Logiciel/_edit#4_print_watchpy)
 
+# 0_hardware_check.py
+## Que fait-il ?
+Hardware_check test les éléments matériel principaux du Hurlomaton dans cet ordre:
+* **Électricité Statique**: si jamais la machine à accumuler de l'électricité statique, le micro sera constament en position haute
+* **Micro**: on vous demandera de hurler afin de s'assurer que le micro soit bien connecté
+* **Caméra**: hardware_check va démarrer la caméra et validera automatiquement si il la trouve
+* **Boutons**: On vous demandera d'appuyer sur chacun un part un histoire de s'assurer qu'ils soient correctement branché.
+* **Internet**: On vous demandera de confirmer (bouton blanc) ou infirmer (bouton noir) l'utilisation d'internet, si vous confirmez, le programme testera la connection internet, sinon il passera juste à l'étape suivante
+* **Imprimante**: Même deal que pour internet, cependant vous devrez vérifiez vous même l'impression  
+
+Suite à cela, il lancera les autres scripts. Hurlomaton et Crop_watch sont toujours lancés, Upload_watch et Print_watch ne sont lancé que si vous avez demander à utiliser l'imprimante et/ou internet
+
+## Qu'exploite t'il ?
+absolument tout ce qu'on trouve dans le projet.
+
 # 1_crop_watch.py
 ## Que fait-il ?
 Crop_watch inspecte le contenu du dossier to_crop, quand une nouvelle photo arrive, il la crop, l'enregistre dans to_upload et si l'utilisateur veut qu'elle soit imprimée, la dépose sur un fichier "polaroïd" et l'envoit dans to_print.
