@@ -7,7 +7,7 @@ Le micro utilisé semble avoir tendance à accumuler l'électricité statique, e
 > Débranchez le quelques instant, pour qu'il se vide du statique en question, puis rebranchez le, recommencez tant que le problème persiste
 
 # Caméra
-## Le programme plante au moment de changer de diapositive et m'indique qu'il ne reçoit aucune réponse de la part de la caméra
+## Le programme plante au moment de tester la caméra et m'indique qu'il ne reçoit aucune réponse de la part de cette dernière
 Cela arrive parfois, si la mise en place de la machine est trop rapide, l'allocation mémoire pour la vidéo n'as pas le temps d'avoir lieu.  
 ouvrez un terminal et tapez  
 > cd dev/hurlomaton  
